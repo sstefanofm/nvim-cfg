@@ -27,6 +27,7 @@ return require('packer').startup(function(use)
     'shaunsingh/nord.nvim',
     as = 'nord',
   }
+  use 'rebelot/kanagawa.nvim'
 
   use {
     "nvim-treesitter/nvim-treesitter",
