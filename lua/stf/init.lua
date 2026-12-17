@@ -1,4 +1,4 @@
 require 'stf.remap'
-require 'stf.packer'
+require 'stf.lazy'
 require 'stf.set'
 require 'stf.diagnostic'
